@@ -10,7 +10,7 @@ COPY ./app .
 
 RUN go build -ldflags="-linkmode external -extldflags -static" -tags netgo -o /app/main ./cmd/main.go
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 WORKDIR /app
 
